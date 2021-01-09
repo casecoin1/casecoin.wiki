@@ -1,0 +1,2 @@
+Welcome to the casecoin wiki!
+Casecoin is a digital currency (also called crypto-currency) that is not backed by any country's central bank or government. Casecoin can be traded for goods or services with vendors who accept Casecoinsas payment. ... The P2P network will monitor and verify the transfer of Casecoin between users
